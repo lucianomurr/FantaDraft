@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-28",
+ "aggiornato": "2026-11-29",
  "infortunati": [
   {
    "s": "Atalanta",
@@ -33,21 +33,9 @@
   },
   {
    "s": "Bologna",
-   "n": "Enem",
-   "d": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out contro Udinese, Parma, Milan e Monza, forfait anche per venerdì a Venezia.",
-   "r": "Da valutare rientro tra i convocati in vista della sfida di campionato nella 14a giornata."
-  },
-  {
-   "s": "Bologna",
-   "n": "El Azzouzi O.",
-   "d": "il centrocampista ai box per una lesione all'adduttore della coscia sinistra",
-   "r": "recuperabile da inizio dicembre."
-  },
-  {
-   "s": "Bologna",
-   "n": "Miranda J.",
-   "d": "il terzino KO a Parma il 7 novembre per una lesione di primo grado al bicipite femorale della coscia sinistra",
-   "r": "tentativo rientro in campo dalla fine di novembre."
+   "n": "De Silvestri",
+   "d": "Il terzino out venerdì a Venezia per un affaticamento muscolare al polpaccio.",
+   "r": "Da valutare in vista del prossimo turno di campionato."
   },
   {
    "s": "Bologna",
@@ -57,9 +45,21 @@
   },
   {
    "s": "Bologna",
-   "n": "De Silvestri",
-   "d": "Il terzino out venerdì a Venezia per un affaticamento muscolare al polpaccio.",
-   "r": "Da valutare in vista del prossimo turno di campionato."
+   "n": "Miranda J.",
+   "d": "il terzino KO a Parma il 7 novembre per una lesione di primo grado al bicipite femorale della coscia sinistra",
+   "r": "tentativo rientro in campo dalla fine di novembre."
+  },
+  {
+   "s": "Bologna",
+   "n": "El Azzouzi O.",
+   "d": "il centrocampista ai box per una lesione all'adduttore della coscia sinistra",
+   "r": "recuperabile da inizio dicembre."
+  },
+  {
+   "s": "Bologna",
+   "n": "Enem",
+   "d": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out contro Udinese, Parma, Milan e Monza, forfait anche per venerdì a Venezia.",
+   "r": "Da valutare rientro tra i convocati in vista della sfida di campionato nella 14a giornata."
   },
   {
    "s": "Cagliari",
@@ -135,6 +135,12 @@
   },
   {
    "s": "Inter",
+   "n": "Martinez Jo.",
+   "d": "Il portiere in tribuna sabato sera contro il Genoa per una contusione alla gamba.",
+   "r": "Da valutare."
+  },
+  {
+   "s": "Inter",
    "n": "Bastoni",
    "d": "Il difensore il 25 novembre in Champions League ha dovuto lasciare il campo per un risentimento al quadricipite della coscia sinistra",
    "r": "proverà a tornare arruolabile dalla metà di dicembre."
@@ -159,15 +165,15 @@
   },
   {
    "s": "Juventus",
-   "n": "Grabara",
-   "d": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro.",
-   "r": "Operazione chirurgica e lungo stop, rientro da aprile."
+   "n": "Thuram K.",
+   "d": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica.",
+   "r": "Lungo stop, ipotizziamo un rientro da gennaio."
   },
   {
    "s": "Juventus",
-   "n": "Yildiz",
-   "d": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro.",
-   "r": "Rientro in campo dalla fine di dicembre."
+   "n": "Grabara",
+   "d": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro.",
+   "r": "Operazione chirurgica e lungo stop, rientro da aprile."
   },
   {
    "s": "Juventus",
@@ -177,9 +183,9 @@
   },
   {
    "s": "Juventus",
-   "n": "Thuram K.",
-   "d": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica.",
-   "r": "Lungo stop, ipotizziamo un rientro da gennaio."
+   "n": "Yildiz",
+   "d": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro.",
+   "r": "Rientro in campo dalla fine di dicembre."
   },
   {
    "s": "Lazio",
@@ -225,9 +231,9 @@
   },
   {
    "s": "Milan",
-   "n": "Saelemaekers",
-   "d": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio).",
-   "r": "Tempi di recupero da valutare."
+   "n": "Bartesaghi",
+   "d": "Il cursore di fascia dei rossoneri fuori causa per lunedì a Cagliari per una peritendinite alla gamba destra",
+   "r": "da valutare in vista della 14a giornata."
   },
   {
    "s": "Milan",
@@ -244,7 +250,19 @@
   {
    "s": "Milan",
    "n": "Modric",
-   "d": "Il regista dei rossoneri non al meglio per un risentimento muscolare alla coscia e a forte rischio la sua presenza lunedì in campionato a Cagliari.",
+   "d": "Il regista dei rossoneri non al meglio per un risentimento muscolare alla coscia e assente lunedì in campionato a Cagliari.",
+   "r": "Da valutare in vista della 14a giornata."
+  },
+  {
+   "s": "Milan",
+   "n": "Saelemaekers",
+   "d": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio).",
+   "r": "Tempi di recupero da valutare."
+  },
+  {
+   "s": "Milan",
+   "n": "Pavlovic",
+   "d": "Il difensore ancora non al meglio per noie fisiche e assente anche lunedì a Cagliari.",
    "r": "Da valutare."
   },
   {
@@ -268,7 +286,7 @@
   {
    "s": "Monza",
    "n": "Ngonge",
-   "d": "L'attaccante out lunedì scorso contro la Fiorentina per noie fisiche.",
+   "d": "L'attaccante out anche per domenica contro la Roma per noie fisiche.",
    "r": "Da valutare in vista del prossimo turno di campionato."
   },
   {
@@ -297,9 +315,9 @@
   },
   {
    "s": "Napoli",
-   "n": "Vergara",
-   "d": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra.",
-   "r": "Lungo stop e ipotizziamo un rientro da febbraio."
+   "n": "Lobotka",
+   "d": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra.",
+   "r": "Recuperabile dalla metà di dicembre."
   },
   {
    "s": "Napoli",
@@ -321,9 +339,9 @@
   },
   {
    "s": "Napoli",
-   "n": "Lobotka",
-   "d": "lo slovacco il 28 ottobre vittima a Monza di una lesione della sindesmosi tibio-peroneale senza instabilità, associata a lesione di basso grado del LPAA della caviglia sinistra.",
-   "r": "Recuperabile dalla metà di dicembre."
+   "n": "Vergara",
+   "d": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra.",
+   "r": "Lungo stop e ipotizziamo un rientro da febbraio."
   },
   {
    "s": "Parma",
@@ -428,58 +446,10 @@
    "r": "Lungo stop e rientro dalla metà di dicembre."
   },
   {
-   "s": "Torino",
-   "n": "Israel",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Genoa",
-   "n": "Nuredini",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Genoa",
-   "n": "Østigård",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Sassuolo",
-   "n": "Paz",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Sassuolo",
-   "n": "Volpato",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Sassuolo",
-   "n": "Skjellerup",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Sassuolo",
-   "n": "Bakola",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
    "s": "Como",
    "n": "Caqueret",
    "d": "Assente per un problema fisico, dettagli non ancora chiari.",
    "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Milan",
-   "n": "Bartesaghi",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Punta a rientrare per la giornata 14 (fonte Gazzetta)."
   }
  ]
 }

@@ -1,164 +1,4 @@
 {
- "Torino": [
-  {
-   "n": "Israel",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Ismajli",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Belghali",
-   "stato": "Da valutare"
-  }
- ],
- "Lazio": [
-  {
-   "n": "Nuno Tavares",
-   "stato": "Rientro alla 15"
-  },
-  {
-   "n": "Sutalo",
-   "stato": "Rientro alla 15"
-  },
-  {
-   "n": "Marusic",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Taylor",
-   "stato": "Da valutare"
-  }
- ],
- "Inter": [
-  {
-   "n": "Bonny",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Çalhanoğlu",
-   "stato": "Rientro alla 17"
-  },
-  {
-   "n": "Bastoni",
-   "stato": "Rientro alla 16"
-  }
- ],
- "Genoa": [
-  {
-   "n": "Nuredini",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Colombo",
-   "stato": "Stagione Finita"
-  },
-  {
-   "n": "Østigård",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Baldanzi",
-   "stato": "Da valutare"
-  }
- ],
- "Udinese": [
-  {
-   "n": "Gueye",
-   "stato": "Rientro alla 19"
-  },
-  {
-   "n": "Bertola",
-   "stato": "Rientro alla 16"
-  },
-  {
-   "n": "Davis",
-   "stato": "Rientro alla 15"
-  }
- ],
- "Fiorentina": [
-  {
-   "n": "Parisi",
-   "stato": "Rientro alla 20"
-  },
-  {
-   "n": "Viery",
-   "stato": "Rientro alla 16"
-  },
-  {
-   "n": "Pongracic",
-   "stato": "Rientro alla 14"
-  }
- ],
- "Sassuolo": [
-  {
-   "n": "Ismaël Koné",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Boloca",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Leysen",
-   "stato": "Stagione Finita"
-  },
-  {
-   "n": "Paz",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Adzic",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Volpato",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Skjellerup",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Bakola",
-   "stato": "Da valutare"
-  }
- ],
- "Napoli": [
-  {
-   "n": "Buongiorno",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Badiashile",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Lobotka",
-   "stato": "Rientro alla 16"
-  },
-  {
-   "n": "Meret",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Alisson Santos",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Vergara",
-   "stato": "Rientro alla 20"
-  },
-  {
-   "n": "Di Lorenzo",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "De Bruyne",
-   "stato": "Da valutare"
-  }
- ],
  "Roma": [
   {
    "n": "Pellegrini",
@@ -264,7 +104,7 @@
  "Milan": [
   {
    "n": "Saelemaekers",
-   "stato": "Rientro alla 28"
+   "stato": "Da valutare"
   },
   {
    "n": "Gabbia",
@@ -276,11 +116,11 @@
   },
   {
    "n": "Loftus-Cheek",
-   "stato": "Rientro alla 14"
+   "stato": "Rientro alla 15"
   },
   {
    "n": "Modric",
-   "stato": "Da valutare"
+   "stato": "Rientro alla 14"
   },
   {
    "n": "Bartesaghi",
@@ -289,6 +129,10 @@
   {
    "n": "Pietro Terracciano",
    "stato": "Da valutare"
+  },
+  {
+   "n": "Pavlovic",
+   "stato": "Rientro alla 14"
   }
  ]
 }
