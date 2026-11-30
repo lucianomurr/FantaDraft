@@ -1,64 +1,4 @@
 {
- "Roma": [
-  {
-   "n": "Pellegrini",
-   "stato": "Rientro alla 20"
-  },
-  {
-   "n": "Rensch",
-   "stato": "Rientro alla 16"
-  }
- ],
- "Monza": [
-  {
-   "n": "Folorunsho",
-   "stato": "Rientro alla 14"
-  },
-  {
-   "n": "Maye",
-   "stato": "Rientro alla 14"
-  },
-  {
-   "n": "Ngonge",
-   "stato": "Rientro alla 14"
-  }
- ],
- "Como": [
-  {
-   "n": "Rodríguez",
-   "stato": "Rientro alla 17"
-  },
-  {
-   "n": "Kean",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Caqueret",
-   "stato": "Da valutare"
-  }
- ],
- "Juventus": [
-  {
-   "n": "Yildiz",
-   "stato": "Rientro alla 15"
-  },
-  {
-   "n": "Thuram",
-   "stato": "Rientro alla 19"
-  },
-  {
-   "n": "Locatelli",
-   "stato": "Rientro alla 28"
-  },
-  {
-   "n": "Grabara",
-   "stato": "Rientro alla 29"
-  },
-  {
-   "n": "González",
-   "stato": "Da valutare"
-  }
- ],
  "Lecce": [
   {
    "n": "Pierotti",
@@ -88,6 +28,10 @@
   },
   {
    "n": "Carnesecchi",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Raspadori",
    "stato": "Da valutare"
   }
  ],
