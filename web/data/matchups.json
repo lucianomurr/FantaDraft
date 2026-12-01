@@ -1,82 +1,82 @@
 {
- "Venezia": {
-  "opp": "Bologna",
+ "Bologna": {
+  "opp": "Roma",
   "home": true
  },
- "Bologna": {
-  "opp": "Venezia",
+ "Roma": {
+  "opp": "Bologna",
+  "home": false
+ },
+ "Monza": {
+  "opp": "Como",
+  "home": true
+ },
+ "Como": {
+  "opp": "Monza",
   "home": false
  },
  "Frosinone": {
-  "opp": "Parma",
+  "opp": "Inter",
   "home": true
  },
- "Parma": {
+ "Inter": {
   "opp": "Frosinone",
   "home": false
  },
- "Torino": {
-  "opp": "Lazio",
-  "home": true
- },
- "Lazio": {
-  "opp": "Torino",
-  "home": false
- },
- "Inter": {
-  "opp": "Genoa",
-  "home": true
- },
- "Genoa": {
-  "opp": "Inter",
-  "home": false
- },
- "Udinese": {
-  "opp": "Fiorentina",
-  "home": true
- },
- "Fiorentina": {
-  "opp": "Udinese",
-  "home": false
- },
- "Sassuolo": {
-  "opp": "Napoli",
-  "home": true
- },
  "Napoli": {
-  "opp": "Sassuolo",
-  "home": false
- },
- "Roma": {
-  "opp": "Monza",
+  "opp": "Lecce",
   "home": true
- },
- "Monza": {
-  "opp": "Roma",
-  "home": false
- },
- "Como": {
-  "opp": "Juventus",
-  "home": true
- },
- "Juventus": {
-  "opp": "Como",
-  "home": false
  },
  "Lecce": {
+  "opp": "Napoli",
+  "home": false
+ },
+ "Genoa": {
+  "opp": "Torino",
+  "home": true
+ },
+ "Torino": {
+  "opp": "Genoa",
+  "home": false
+ },
+ "Lazio": {
   "opp": "Atalanta",
   "home": true
  },
  "Atalanta": {
-  "opp": "Lecce",
+  "opp": "Lazio",
   "home": false
  },
- "Cagliari": {
-  "opp": "Milan",
+ "Juventus": {
+  "opp": "Udinese",
   "home": true
  },
+ "Udinese": {
+  "opp": "Juventus",
+  "home": false
+ },
  "Milan": {
+  "opp": "Parma",
+  "home": true
+ },
+ "Parma": {
+  "opp": "Milan",
+  "home": false
+ },
+ "Venezia": {
+  "opp": "Sassuolo",
+  "home": true
+ },
+ "Sassuolo": {
+  "opp": "Venezia",
+  "home": false
+ },
+ "Fiorentina": {
   "opp": "Cagliari",
+  "home": true
+ },
+ "Cagliari": {
+  "opp": "Fiorentina",
   "home": false
  }
 }
