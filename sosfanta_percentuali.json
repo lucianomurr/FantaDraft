@@ -841,6 +841,16 @@
      "riv": null
     },
     {
+     "n": "Badiashile",
+     "pct": 5,
+     "riv": null
+    },
+    {
+     "n": "Di Lorenzo",
+     "pct": 5,
+     "riv": null
+    },
+    {
      "n": "Marianucci",
      "pct": 5,
      "riv": null
@@ -1045,11 +1055,6 @@
      "riv": "Casadei"
     },
     {
-     "n": "El Shaarawy",
-     "pct": 5,
-     "riv": null
-    },
-    {
      "n": "Sommariva",
      "pct": 5,
      "riv": null
@@ -1080,6 +1085,11 @@
      "riv": null
     },
     {
+     "n": "El Shaarawy",
+     "pct": 5,
+     "riv": null
+    },
+    {
      "n": "Sow",
      "pct": 5,
      "riv": null
@@ -1091,21 +1101,6 @@
     },
     {
      "n": "Havel",
-     "pct": 5,
-     "riv": null
-    },
-    {
-     "n": "Comert",
-     "pct": 5,
-     "riv": null
-    },
-    {
-     "n": "Fitz-Jim",
-     "pct": 5,
-     "riv": null
-    },
-    {
-     "n": "Oristanio",
      "pct": 5,
      "riv": null
     },
@@ -1125,7 +1120,22 @@
      "riv": null
     },
     {
+     "n": "Comert",
+     "pct": 5,
+     "riv": null
+    },
+    {
+     "n": "Fitz-Jim",
+     "pct": 5,
+     "riv": null
+    },
+    {
      "n": "Ilkhan",
+     "pct": 5,
+     "riv": null
+    },
+    {
+     "n": "Oristanio",
      "pct": 5,
      "riv": null
     },
