@@ -1,1 +1,321 @@
-{}
+{
+ "Bologna": [
+  {
+   "n": "Holm",
+   "stato": "Rientro alla 22"
+  },
+  {
+   "n": "Enem",
+   "stato": "Da valutare"
+  }
+ ],
+ "Roma": [
+  {
+   "n": "Pellegrini",
+   "stato": "Rientro alla 20"
+  },
+  {
+   "n": "Rensch",
+   "stato": "Rientro alla 16"
+  }
+ ],
+ "Monza": [],
+ "Como": [
+  {
+   "n": "Rodríguez",
+   "stato": "Rientro alla 17"
+  },
+  {
+   "n": "Kean",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Kambwala",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Milla",
+   "stato": "Da valutare"
+  }
+ ],
+ "Frosinone": [
+  {
+   "n": "Bîrligea",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Kvernadze",
+   "stato": "Da valutare"
+  }
+ ],
+ "Inter": [
+  {
+   "n": "Çalhanoğlu",
+   "stato": "Rientro alla 17"
+  },
+  {
+   "n": "Bastoni",
+   "stato": "Rientro alla 16"
+  }
+ ],
+ "Napoli": [
+  {
+   "n": "Buongiorno",
+   "stato": "Rientro alla 22"
+  },
+  {
+   "n": "Lobotka",
+   "stato": "Rientro alla 18"
+  },
+  {
+   "n": "Meret",
+   "stato": "Rientro alla 22"
+  },
+  {
+   "n": "Alisson Santos",
+   "stato": "Rientro alla 16"
+  },
+  {
+   "n": "Vergara",
+   "stato": "Rientro alla 24"
+  },
+  {
+   "n": "De Bruyne",
+   "stato": "Da valutare"
+  }
+ ],
+ "Lecce": [
+  {
+   "n": "Pierotti",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Kaba",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Ilic",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Fatah",
+   "stato": "Da valutare"
+  }
+ ],
+ "Genoa": [
+  {
+   "n": "Nuredini",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Colombo",
+   "stato": "Stagione Finita"
+  },
+  {
+   "n": "Østigård",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Baldanzi",
+   "stato": "Da valutare"
+  }
+ ],
+ "Torino": [
+  {
+   "n": "Israel",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Ismajli",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Belghali",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Cacciamani",
+   "stato": "Rientro alla 16"
+  }
+ ],
+ "Lazio": [
+  {
+   "n": "Nuno Tavares",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Sutalo",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Marusic",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Taylor",
+   "stato": "Da valutare"
+  }
+ ],
+ "Atalanta": [
+  {
+   "n": "Hien",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Kossounou",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Pompei",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Carnesecchi",
+   "stato": "Rientro alla 18"
+  },
+  {
+   "n": "Raspadori",
+   "stato": "Da valutare"
+  }
+ ],
+ "Juventus": [
+  {
+   "n": "Yildiz",
+   "stato": "Rientro alla 15"
+  },
+  {
+   "n": "Thuram",
+   "stato": "Rientro alla 19"
+  },
+  {
+   "n": "Locatelli",
+   "stato": "Rientro alla 28"
+  },
+  {
+   "n": "Grabara",
+   "stato": "Rientro alla 29"
+  }
+ ],
+ "Udinese": [
+  {
+   "n": "Gueye",
+   "stato": "Rientro alla 20"
+  },
+  {
+   "n": "Bertola",
+   "stato": "Rientro alla 17"
+  },
+  {
+   "n": "Davis",
+   "stato": "Rientro alla 15"
+  }
+ ],
+ "Milan": [
+  {
+   "n": "Saelemaekers",
+   "stato": "Rientro alla 28"
+  },
+  {
+   "n": "Gabbia",
+   "stato": "Rientro alla 20"
+  },
+  {
+   "n": "Chukwueze",
+   "stato": "Rientro alla 24"
+  },
+  {
+   "n": "Modric",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Pietro Terracciano",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Loftus-Cheek",
+   "stato": "Rientro alla 15"
+  }
+ ],
+ "Parma": [
+  {
+   "n": "Romero",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Drobnic",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Britschgi",
+   "stato": "Da valutare"
+  }
+ ],
+ "Venezia": [
+  {
+   "n": "Franjic",
+   "stato": "Rientro alla 15"
+  },
+  {
+   "n": "Sverko",
+   "stato": "Rientro alla 18"
+  }
+ ],
+ "Sassuolo": [
+  {
+   "n": "Ismaël Koné",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Boloca",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Leysen",
+   "stato": "Stagione Finita"
+  },
+  {
+   "n": "Paz",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Adzic",
+   "stato": "Da valutare"
+  }
+ ],
+ "Fiorentina": [
+  {
+   "n": "Parisi",
+   "stato": "Rientro alla 20"
+  },
+  {
+   "n": "Viery",
+   "stato": "Rientro alla 16"
+  },
+  {
+   "n": "de Gea",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Pongracic",
+   "stato": "Rientro alla 16"
+  }
+ ],
+ "Cagliari": [
+  {
+   "n": "Felici",
+   "stato": "Rientro alla 30"
+  },
+  {
+   "n": "Liteta",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Mina",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Kofler",
+   "stato": "Da valutare"
+  }
+ ]
+}

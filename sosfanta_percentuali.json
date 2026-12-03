@@ -80,7 +80,7 @@
     },
     {
      "n": "Hermoso",
-     "pct": 95,
+     "pct": 60,
      "riv": null
     },
     {
@@ -90,7 +90,7 @@
     },
     {
      "n": "Konè M.",
-     "pct": 95,
+     "pct": 60,
      "riv": null
     },
     {
@@ -115,7 +115,7 @@
     },
     {
      "n": "Malen",
-     "pct": 60,
+     "pct": 51,
      "riv": null
     },
     {
@@ -135,7 +135,7 @@
     },
     {
      "n": "Castro S.",
-     "pct": 40,
+     "pct": 49,
      "riv": "Malen"
     },
     {
@@ -144,9 +144,19 @@
      "riv": "Mora"
     },
     {
+     "n": "De Roon",
+     "pct": 40,
+     "riv": "Konè M."
+    },
+    {
      "n": "Molina N.",
      "pct": 49,
      "riv": "Lulli"
+    },
+    {
+     "n": "Balerdi",
+     "pct": 40,
+     "riv": "Hermoso"
     },
     {
      "n": "Pessina Mas.",
@@ -155,6 +165,11 @@
     },
     {
      "n": "Alhassane",
+     "pct": 5,
+     "riv": null
+    },
+    {
+     "n": "De Silvestri",
      "pct": 5,
      "riv": null
     },
@@ -209,22 +224,12 @@
      "riv": null
     },
     {
-     "n": "Balerdi",
-     "pct": 5,
-     "riv": null
-    },
-    {
      "n": "Ghilardi",
      "pct": 5,
      "riv": null
     },
     {
      "n": "Koulierakis",
-     "pct": 5,
-     "riv": null
-    },
-    {
-     "n": "De Roon",
      "pct": 5,
      "riv": null
     },
@@ -299,12 +304,12 @@
     },
     {
      "n": "Butez",
-     "pct": 51,
+     "pct": 95,
      "riv": null
     },
     {
      "n": "Couto",
-     "pct": 60,
+     "pct": 95,
      "riv": null
     },
     {
@@ -319,7 +324,7 @@
     },
     {
      "n": "Kaiki",
-     "pct": 95,
+     "pct": 55,
      "riv": null
     },
     {
@@ -383,14 +388,9 @@
      "riv": "Liberali"
     },
     {
-     "n": "Smolcic I.",
-     "pct": 40,
-     "riv": "Couto"
-    },
-    {
-     "n": "Sanchez Ro.",
-     "pct": 49,
-     "riv": "Butez"
+     "n": "Valle",
+     "pct": 45,
+     "riv": "Kaiki"
     },
     {
      "n": "Strajnar",
@@ -433,6 +433,11 @@
      "riv": null
     },
     {
+     "n": "Sanchez Ro.",
+     "pct": 5,
+     "riv": null
+    },
+    {
      "n": "Vigorito",
      "pct": 5,
      "riv": null
@@ -444,6 +449,11 @@
     },
     {
      "n": "Kempf",
+     "pct": 5,
+     "riv": null
+    },
+    {
+     "n": "Smolcic I.",
      "pct": 5,
      "riv": null
     },
@@ -578,12 +588,12 @@
     },
     {
      "n": "Thuram",
-     "pct": 51,
+     "pct": 95,
      "riv": null
     },
     {
      "n": "Martinez L.",
-     "pct": 95,
+     "pct": 55,
      "riv": null
     },
     {
@@ -608,8 +618,8 @@
     },
     {
      "n": "Esposito F.P.",
-     "pct": 49,
-     "riv": "Thuram"
+     "pct": 45,
+     "riv": "Martinez L."
     },
     {
      "n": "Mkhitaryan",
@@ -677,7 +687,17 @@
      "riv": null
     },
     {
+     "n": "Bonny",
+     "pct": 5,
+     "riv": null
+    },
+    {
      "n": "Di Gennaro",
+     "pct": 5,
+     "riv": null
+    },
+    {
+     "n": "Martinez Jo.",
      "pct": 5,
      "riv": null
     },
@@ -732,7 +752,7 @@
     },
     {
      "n": "Olivera",
-     "pct": 60,
+     "pct": 55,
      "riv": null
     },
     {
@@ -821,8 +841,8 @@
      "riv": null
     },
     {
-     "n": "Favasuli",
-     "pct": 40,
+     "n": "Di Lorenzo",
+     "pct": 45,
      "riv": "Olivera"
     },
     {
@@ -846,7 +866,7 @@
      "riv": null
     },
     {
-     "n": "Di Lorenzo",
+     "n": "Favasuli",
      "pct": 5,
      "riv": null
     },
@@ -1035,7 +1055,7 @@
      "riv": "Messias"
     },
     {
-     "n": "Mitaj",
+     "n": "Sow",
      "pct": 49,
      "riv": "Frendrup"
     },
@@ -1070,6 +1090,11 @@
      "riv": null
     },
     {
+     "n": "Mitaj",
+     "pct": 5,
+     "riv": null
+    },
+    {
      "n": "Puczka",
      "pct": 5,
      "riv": null
@@ -1086,11 +1111,6 @@
     },
     {
      "n": "El Shaarawy",
-     "pct": 5,
-     "riv": null
-    },
-    {
-     "n": "Sow",
      "pct": 5,
      "riv": null
     },
@@ -1344,12 +1364,22 @@
      "riv": null
     },
     {
+     "n": "Pompei",
+     "pct": 5,
+     "riv": null
+    },
+    {
      "n": "Sonzogni",
      "pct": 5,
      "riv": null
     },
     {
      "n": "Bernasconi",
+     "pct": 5,
+     "riv": null
+    },
+    {
+     "n": "Kossounou",
      "pct": 5,
      "riv": null
     },
@@ -1418,7 +1448,7 @@
      "riv": null
     },
     {
-     "n": "Sarr P.",
+     "n": "Douglas Luiz",
      "pct": 51,
      "riv": null
     },
@@ -1508,9 +1538,9 @@
      "riv": "Cambiaso"
     },
     {
-     "n": "Douglas Luiz",
+     "n": "Sarr P.",
      "pct": 49,
-     "riv": "Sarr P."
+     "riv": "Douglas Luiz"
     },
     {
      "n": "Kelly L.",
@@ -1638,7 +1668,7 @@
     },
     {
      "n": "Diawara S.",
-     "pct": 95,
+     "pct": 55,
      "riv": null
     },
     {
@@ -1737,6 +1767,11 @@
      "riv": "Ramos G."
     },
     {
+     "n": "Pavlovic",
+     "pct": 45,
+     "riv": "Diawara S."
+    },
+    {
      "n": "Lontani",
      "pct": 45,
      "riv": "Tourè E."
@@ -1753,6 +1788,11 @@
     },
     {
      "n": "Torriani",
+     "pct": 5,
+     "riv": null
+    },
+    {
+     "n": "Bartesaghi",
      "pct": 5,
      "riv": null
     },
