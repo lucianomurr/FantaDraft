@@ -7,6 +7,10 @@
   {
    "n": "Enem",
    "stato": "Da valutare"
+  },
+  {
+   "n": "El Azzouzi",
+   "stato": "Da valutare"
   }
  ],
  "Roma": [
@@ -19,7 +23,20 @@
    "stato": "Rientro alla 16"
   }
  ],
- "Monza": [],
+ "Monza": [
+  {
+   "n": "Folorunsho",
+   "stato": "Rientro alla 15"
+  },
+  {
+   "n": "Ngonge",
+   "stato": "Rientro alla 15"
+  },
+  {
+   "n": "Maye",
+   "stato": "Da valutare"
+  }
+ ],
  "Como": [
   {
    "n": "Rodríguez",
@@ -35,6 +52,10 @@
   },
   {
    "n": "Milla",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Baturina",
    "stato": "Da valutare"
   }
  ],
@@ -56,6 +77,10 @@
   {
    "n": "Bastoni",
    "stato": "Rientro alla 16"
+  },
+  {
+   "n": "Bisseck",
+   "stato": "Da valutare"
   }
  ],
  "Napoli": [
@@ -105,7 +130,7 @@
  "Genoa": [
   {
    "n": "Nuredini",
-   "stato": "Da valutare"
+   "stato": "Rientro alla 17"
   },
   {
    "n": "Colombo",
@@ -130,12 +155,8 @@
    "stato": "Da valutare"
   },
   {
-   "n": "Belghali",
-   "stato": "Da valutare"
-  },
-  {
    "n": "Cacciamani",
-   "stato": "Rientro alla 16"
+   "stato": "Da valutare"
   }
  ],
  "Lazio": [
@@ -145,28 +166,16 @@
   },
   {
    "n": "Sutalo",
-   "stato": "Da valutare"
+   "stato": "Rientro alla 16"
   },
   {
    "n": "Marusic",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Taylor",
-   "stato": "Da valutare"
+   "stato": "Rientro alla 16"
   }
  ],
  "Atalanta": [
   {
    "n": "Hien",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Kossounou",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Pompei",
    "stato": "Da valutare"
   },
   {
@@ -194,6 +203,10 @@
   {
    "n": "Grabara",
    "stato": "Rientro alla 29"
+  },
+  {
+   "n": "Kelly",
+   "stato": "Da valutare"
   }
  ],
  "Udinese": [
@@ -203,11 +216,15 @@
   },
   {
    "n": "Bertola",
-   "stato": "Rientro alla 17"
+   "stato": "Rientro alla 16"
   },
   {
    "n": "Davis",
    "stato": "Rientro alla 15"
+  },
+  {
+   "n": "Piotrowski",
+   "stato": "Rientro alla 18"
   }
  ],
  "Milan": [
@@ -222,10 +239,6 @@
   {
    "n": "Chukwueze",
    "stato": "Rientro alla 24"
-  },
-  {
-   "n": "Modric",
-   "stato": "Da valutare"
   },
   {
    "n": "Pietro Terracciano",
@@ -258,6 +271,10 @@
   {
    "n": "Sverko",
    "stato": "Rientro alla 18"
+  },
+  {
+   "n": "Thierry Correia",
+   "stato": "Rientro alla 15"
   }
  ],
  "Sassuolo": [
@@ -279,6 +296,14 @@
   },
   {
    "n": "Adzic",
+   "stato": "Stagione Finita"
+  },
+  {
+   "n": "Skjellerup",
+   "stato": "Da valutare"
+  },
+  {
+   "n": "Turati",
    "stato": "Da valutare"
   }
  ],
@@ -288,16 +313,12 @@
    "stato": "Rientro alla 20"
   },
   {
-   "n": "Viery",
-   "stato": "Rientro alla 16"
-  },
-  {
-   "n": "de Gea",
-   "stato": "Da valutare"
-  },
-  {
    "n": "Pongracic",
    "stato": "Rientro alla 16"
+  },
+  {
+   "n": "Viery",
+   "stato": "Rientro alla 15"
   }
  ],
  "Cagliari": [
