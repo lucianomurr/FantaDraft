@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04",
+ "aggiornato": "2026-12-05",
  "infortunati": [
   {
    "s": "Atalanta",
@@ -9,15 +9,15 @@
   },
   {
    "s": "Atalanta",
-   "n": "Carnesecchi",
-   "d": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter.",
-   "r": "Recuperabile da inizio gennaio."
-  },
-  {
-   "s": "Atalanta",
    "n": "Raspadori",
    "d": "l'attaccante fuori a fine novembre contro il Lecce per una elongazione al bicipite femorale destro e",
    "r": "punta a tornare convocabile dalla seconda metà di dicembre."
+  },
+  {
+   "s": "Atalanta",
+   "n": "Carnesecchi",
+   "d": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter.",
+   "r": "Recuperabile da inizio gennaio."
   },
   {
    "s": "Bologna",
@@ -45,15 +45,9 @@
   },
   {
    "s": "Cagliari",
-   "n": "Kofler",
-   "d": "il difensore si è fermato il 30 novembre contro il Milan a causa di unnsovraccarico post-traumatico al ginocchio destro.",
-   "r": "Assente di certo lunedì a Firenze, da valutare in vista della 15a giornata di campionato."
-  },
-  {
-   "s": "Cagliari",
-   "n": "Mina",
-   "d": "il colombiano condizionato da una lesione di basso grado al quadricipite femorale",
-   "r": "rientro dalla seconda metà di dicembre."
+   "n": "Felici",
+   "d": "il centrocampista KO il 7 settembre contro il Lecce in casa vittima della rottura del legamento crociato anteriore.",
+   "r": "Verrà operato e costretto a un lungo stop (ipotizziamo un rientro da marzo)."
   },
   {
    "s": "Cagliari",
@@ -63,15 +57,15 @@
   },
   {
    "s": "Cagliari",
-   "n": "Felici",
-   "d": "il centrocampista KO il 7 settembre contro il Lecce in casa vittima della rottura del legamento crociato anteriore.",
-   "r": "Verrà operato e costretto a un lungo stop (ipotizziamo un rientro da marzo)."
+   "n": "Mina",
+   "d": "il colombiano condizionato da una lesione di basso grado al quadricipite femorale",
+   "r": "rientro dalla seconda metà di dicembre."
   },
   {
    "s": "Como",
    "n": "Milla",
-   "d": "il centrocampista KO il 29 novembre contro la Juve vittima di un guaio muscolare alla gamba che andrà valutato. Assente di certo sabato a Monza.",
-   "r": "Tempi di recupero da valutare."
+   "d": "il centrocampista KO il 29 novembre contro la Juve vittima di un guaio muscolare alla gamba e assente di certo sabato a Monza.",
+   "r": "Da valutare in vista della 15a di campionato."
   },
   {
    "s": "Como",
@@ -81,21 +75,9 @@
   },
   {
    "s": "Como",
-   "n": "Kambwala",
-   "d": "il difensore fermo ai box per un problema fisico, out nel prossimo turno di campionato.",
-   "r": "Da valutare."
-  },
-  {
-   "s": "Como",
    "n": "Kean",
    "d": "l'attaccante si sottoporrà a nuove cure per un problema osseo alla gamba destra. Ipotizziamo un recupero da fine gennaio, ma la situazione rimane da monitorare.",
    "r": "Tempi di recupero da valutare."
-  },
-  {
-   "s": "Fiorentina",
-   "n": "Pongracic",
-   "d": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra",
-   "r": "rientro dalla prima metà di dicembre."
   },
   {
    "s": "Fiorentina",
@@ -108,6 +90,12 @@
    "n": "Parisi",
    "d": "il cursore di fascia della Viola sta ultimando l'iter di recupero dall'infortunio al legamento crociato al ginocchio",
    "r": "punta a tornare convocabile dalla seconda metà di dicembre."
+  },
+  {
+   "s": "Fiorentina",
+   "n": "Pongracic",
+   "d": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra",
+   "r": "rientro dalla prima metà di dicembre."
   },
   {
    "s": "Frosinone",
@@ -135,6 +123,12 @@
   },
   {
    "s": "Inter",
+   "n": "Calhanoglu",
+   "d": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra",
+   "r": "rientro in campo dalla seconda metà di dicembre."
+  },
+  {
+   "s": "Inter",
    "n": "Bastoni",
    "d": "Il difensore il 25 novembre in Champions League ha dovuto lasciare il campo per un risentimento al quadricipite della coscia sinistra",
    "r": "proverà a tornare arruolabile dalla metà di dicembre."
@@ -146,22 +140,10 @@
    "r": "Da valutare il pieno recupero in vista della 15a giornata."
   },
   {
-   "s": "Inter",
-   "n": "Calhanoglu",
-   "d": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra",
-   "r": "rientro in campo dalla seconda metà di dicembre."
-  },
-  {
    "s": "Juventus",
-   "n": "Grabara",
-   "d": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro.",
-   "r": "Operazione chirurgica e lungo stop, rientro da aprile."
-  },
-  {
-   "s": "Juventus",
-   "n": "Thuram K.",
-   "d": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica.",
-   "r": "Lungo stop, ipotizziamo un rientro da metà gennaio."
+   "n": "Cabal",
+   "d": "Il difensore KO il 3 dicembre in Coppa Italia vittima di una disinserzione parziale del tendine del muscolo lungo adduttore.",
+   "r": "Assente in campionato domenica contro l'Udinese, verrà operato nei prossimi giorni e verranno poi valutati i tempi di recupero."
   },
   {
    "s": "Juventus",
@@ -171,15 +153,21 @@
   },
   {
    "s": "Juventus",
+   "n": "Thuram K.",
+   "d": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica.",
+   "r": "Lungo stop, ipotizziamo un rientro da metà gennaio."
+  },
+  {
+   "s": "Juventus",
    "n": "Yildiz",
    "d": "l'attaccante turco, dopo la gara di Frosinone (23 agosto), ha lamentato un problema al piede. Operato il 31 agosto di osteosintesi della frattura della base del V metatarso del piede sinistro, sta ora riprendendo il lavoro sul campo d'allenamento.",
    "r": "Rientro possibile tra i convocati dalla seconda metà di dicembre."
   },
   {
-   "s": "Lazio",
-   "n": "Tavares N.",
-   "d": "il terzino dei biancocelesti costretto al cambio l'8 novembre a Napoli a causa di un guaio muscolare al flessore della gamba.",
-   "r": "Recuperabile dalla prima metà di dicembre, sta provando a recuperare in extremis per domenica contro l’Atalanta."
+   "s": "Juventus",
+   "n": "Grabara",
+   "d": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro.",
+   "r": "Operazione chirurgica e lungo stop, rientro da aprile."
   },
   {
    "s": "Lazio",
@@ -192,6 +180,24 @@
    "n": "Sutalo J.",
    "d": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba.",
    "r": "Recuperabile dalla fine di dicembre."
+  },
+  {
+   "s": "Lazio",
+   "n": "Taylor K.",
+   "d": "Il centrocampista il 25 novembre non ha terminato l'allenamento a causa di un edema muscolare alla gamba che lo ha poi escluso contro Torino e anche Atalanta.",
+   "r": "Recuperabile nel derby della 15a giornata di campionato."
+  },
+  {
+   "s": "Lazio",
+   "n": "Tavares N.",
+   "d": "il terzino dei biancocelesti costretto al cambio l'8 novembre a Napoli a causa di un guaio muscolare al flessore della gamba.",
+   "r": "Recuperabile dalla prima metà di dicembre, ci sarà nel derby della 15a."
+  },
+  {
+   "s": "Lecce",
+   "n": "Gandelman",
+   "d": "Lavoro a parte in settimana a Martignano per il centrocampista a causa di un fastidioso mal di schiena, assente sabato a Napoli.",
+   "r": "Da valutare in vista della 15a giornata di campionato."
   },
   {
    "s": "Lecce",
@@ -207,33 +213,21 @@
   },
   {
    "s": "Lecce",
-   "n": "Gandelman",
-   "d": "Lavoro a parte in settimana a Martignano per il centrocampista a causa di un fastidioso mal di schiena, assente sabato a Napoli.",
-   "r": "Da valutare in vista della 15a giornata di campionato."
-  },
-  {
-   "s": "Lecce",
    "n": "Kaba",
    "d": "il centrocampista ai box per una lesione di primo grado al bicipite femorale della coscia destra",
    "r": "recuperabile dalla fine di dicembre."
   },
   {
-   "s": "Milan",
-   "n": "Saelemaekers",
-   "d": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio).",
-   "r": "Tempi di recupero da valutare."
+   "s": "Lecce",
+   "n": "Tiago Gabriel",
+   "d": "il difensore non al meglio per noie fisiche e non figura tra i convocati per sabato sera al Maradona di Napoli.",
+   "r": "Da valutare in vista della 15a di campionato."
   },
   {
    "s": "Milan",
-   "n": "Chukwueze",
-   "d": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop.",
-   "r": "Ipotesi di rientro in campo da aprile."
-  },
-  {
-   "s": "Milan",
-   "n": "Loftus-Cheek",
-   "d": "il centrocampista in recupero da una lesione muscolare al flessore ravvisato sul finire del match di Udine (25 ottobre).",
-   "r": "Recuperabile dall'inizio di dicembre, punta a tornare convocabile già per domenica in casa contro il Parma."
+   "n": "Terracciano",
+   "d": "il portiere non al meglio per noie fisiche, a rischio forfait anche nel prossimo turno di campionato contro il Parma.",
+   "r": "Condizioni da valutare nei prossimi allenamenti."
   },
   {
    "s": "Milan",
@@ -243,9 +237,27 @@
   },
   {
    "s": "Milan",
-   "n": "Terracciano",
-   "d": "il portiere non al meglio per noie fisiche, a rischio forfait anche nel prossimo turno di campionato contro il Parma.",
-   "r": "Condizioni da valutare nei prossimi allenamenti."
+   "n": "Gila",
+   "d": "Il difensore frenato nella rifinitura di sabato per un'infiammazione al tendine rotuleo del ginocchio.",
+   "r": "Condizioni da valutare, di certo assente domenica sera contro il Parma al Meazza."
+  },
+  {
+   "s": "Milan",
+   "n": "Saelemaekers",
+   "d": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio).",
+   "r": "Tempi di recupero da valutare."
+  },
+  {
+   "s": "Milan",
+   "n": "Loftus-Cheek",
+   "d": "il centrocampista in recupero da una lesione muscolare al flessore ravvisato sul finire del match di Udine (25 ottobre).",
+   "r": "Recuperabile dall'inizio di dicembre, punta a tornare convocabile già per domenica in casa contro il Parma."
+  },
+  {
+   "s": "Milan",
+   "n": "Chukwueze",
+   "d": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop.",
+   "r": "Ipotesi di rientro in campo da aprile."
   },
   {
    "s": "Monza",
@@ -255,9 +267,21 @@
   },
   {
    "s": "Napoli",
-   "n": "Meret",
-   "d": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e",
-   "r": "ipotizziamo un rientro in campo da gennaio."
+   "n": "Santos A.",
+   "d": "l'ala offensiva azzurra KO il 18 ottobre a Venezia, vittima di una lesione distrattiva di medio grado del bicipite femorale sinistro.",
+   "r": "Recuperabile dalla prima metà di dicembre."
+  },
+  {
+   "s": "Napoli",
+   "n": "De Bruyne",
+   "d": "Il centrocampista non al meglio per un lieve affaticamento muscolare alla gamba e fuori contro Sassuolo e Lecce.",
+   "r": "Da valutare in vista della 15a giornata di campionato."
+  },
+  {
+   "s": "Napoli",
+   "n": "Vergara",
+   "d": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra.",
+   "r": "Lungo stop e ipotizziamo un rientro da febbraio."
   },
   {
    "s": "Napoli",
@@ -273,39 +297,15 @@
   },
   {
    "s": "Napoli",
-   "n": "Vergara",
-   "d": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra.",
-   "r": "Lungo stop e ipotizziamo un rientro da febbraio."
-  },
-  {
-   "s": "Napoli",
-   "n": "De Bruyne",
-   "d": "Il centrocampista non al meglio per un lieve affaticamento muscolare alla gamba e fuori contro Sassuolo e Lecce.",
-   "r": "Da valutare in vista della 15a giornata di campionato."
-  },
-  {
-   "s": "Napoli",
-   "n": "Santos A.",
-   "d": "l'ala offensiva azzurra KO il 18 ottobre a Venezia, vittima di una lesione distrattiva di medio grado del bicipite femorale sinistro.",
-   "r": "Recuperabile dalla prima metà di dicembre."
-  },
-  {
-   "s": "Parma",
-   "n": "Drobnic",
-   "d": "Il difensore in lento recupero da un problema al piede e",
-   "r": "rimane da valutare in vista della 15a giornata di campionato."
+   "n": "Meret",
+   "d": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e",
+   "r": "ipotizziamo un rientro in campo da gennaio."
   },
   {
    "s": "Parma",
    "n": "Britschgi",
    "d": "il cursore di fascia dei ducali ai box per una distrazione di basso grado al flessore della coscia destra",
    "r": "recuperabile dalla seconda metà di dicembre."
-  },
-  {
-   "s": "Parma",
-   "n": "Romero D.",
-   "d": "l'attaccante KO il 7 novembre contro il Bologna vittima in campo di una lussazione acromion-claveare della spalla destra.",
-   "r": "Recuperabile dalla metà di dicembre."
   },
   {
    "s": "Roma",
@@ -351,9 +351,9 @@
   },
   {
    "s": "Torino",
-   "n": "Ismajli",
-   "d": "il difensore ai box per una distrazione di basso grado agli adduttori della coscia sinistra",
-   "r": "tentativo di rientro dalla seconda metà di dicembre."
+   "n": "Rodriguez R.",
+   "d": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dall'inizio di dicembre.",
+   "r": "Da valutare per domenica a Genova."
   },
   {
    "s": "Torino",
@@ -363,21 +363,21 @@
   },
   {
    "s": "Torino",
-   "n": "Rodriguez R.",
-   "d": "Il difensore svizzero in recupero da una lesione tendinea di basso grado ai muscoli flessori della coscia sinistra, rientro possibile dall'inizio di dicembre.",
-   "r": "Da valutare per domenica a Genova."
+   "n": "Ismajli",
+   "d": "il difensore ai box per una distrazione di basso grado agli adduttori della coscia sinistra",
+   "r": "tentativo di rientro dalla seconda metà di dicembre."
   },
   {
    "s": "Udinese",
-   "n": "Gueye",
-   "d": "L'attaccante vittima di un problema alla caviglia a fine settembre.",
-   "r": "Ha deciso di operarsi, lungo stop di circa tre mesi e possibile ritorno in campo da fine gennaio."
+   "n": "Bertola",
+   "d": "Il difensore alle prese con un problema muscolare alla coscia destra dalla metà di novembre",
+   "r": "condizioni da valutare ma sarà out nel prossimo turno di campionato."
   },
   {
    "s": "Udinese",
-   "n": "Davis K.",
-   "d": "l'attaccante condizionato da noie muscolari all'adduttore e, dopo aver saltato le sfide contro Bologna e Fiorentina, rischia di star fuori anche nel prossimo turno di campionato contro la Juventus.",
-   "r": "Da valutare, nel mirino la convocazione nella sfida dell'11 dicembre contro il Frosinone."
+   "n": "Zanoli",
+   "d": "Il cursore di fascia dei friulani vittima di una lesione all'adduttore sinistro",
+   "r": "recuperabile dalla fine di dicembre."
   },
   {
    "s": "Udinese",
@@ -387,9 +387,15 @@
   },
   {
    "s": "Udinese",
-   "n": "Bertola",
-   "d": "Il difensore alle prese con un problema muscolare alla coscia destra dalla metà di novembre",
-   "r": "condizioni da valutare ma sarà out nel prossimo turno di campionato."
+   "n": "Davis K.",
+   "d": "l'attaccante sta curando una lesione al bicipite femorale destro",
+   "r": "ipotizziamo un rientro tra i convocati da gennaio (si teme verso la fine del mese)."
+  },
+  {
+   "s": "Udinese",
+   "n": "Gueye",
+   "d": "L'attaccante vittima di un problema alla caviglia a fine settembre.",
+   "r": "Ha deciso di operarsi, lungo stop di circa tre mesi e possibile ritorno in campo da fine gennaio."
   },
   {
    "s": "Venezia",
@@ -410,30 +416,6 @@
    "r": "Da valutare in vista della 15a giornata di campionato."
   },
   {
-   "s": "Monza",
-   "n": "Folorunsho",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Punta a rientrare per la giornata 15 (fonte Gazzetta)."
-  },
-  {
-   "s": "Monza",
-   "n": "Maye",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Como",
-   "n": "Baturina",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
-   "s": "Lecce",
-   "n": "Fatah",
-   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
-   "r": "Condizioni da valutare (fonte Gazzetta)."
-  },
-  {
    "s": "Genoa",
    "n": "Nuredini",
    "d": "Assente per un problema fisico, dettagli non ancora chiari.",
@@ -452,14 +434,14 @@
    "r": "Condizioni da valutare (fonte Gazzetta)."
   },
   {
-   "s": "Torino",
-   "n": "Israel",
+   "s": "Parma",
+   "n": "Romero",
    "d": "Assente per un problema fisico, dettagli non ancora chiari.",
    "r": "Condizioni da valutare (fonte Gazzetta)."
   },
   {
-   "s": "Juventus",
-   "n": "Kelly",
+   "s": "Parma",
+   "n": "Drobnic",
    "d": "Assente per un problema fisico, dettagli non ancora chiari.",
    "r": "Condizioni da valutare (fonte Gazzetta)."
   },
@@ -472,6 +454,12 @@
   {
    "s": "Sassuolo",
    "n": "Skjellerup",
+   "d": "Assente per un problema fisico, dettagli non ancora chiari.",
+   "r": "Condizioni da valutare (fonte Gazzetta)."
+  },
+  {
+   "s": "Cagliari",
+   "n": "Kofler",
    "d": "Assente per un problema fisico, dettagli non ancora chiari.",
    "r": "Condizioni da valutare (fonte Gazzetta)."
   }

@@ -1,64 +1,4 @@
 {
- "Bologna": [
-  {
-   "n": "Holm",
-   "stato": "Rientro alla 22"
-  },
-  {
-   "n": "Enem",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "El Azzouzi",
-   "stato": "Da valutare"
-  }
- ],
- "Roma": [
-  {
-   "n": "Pellegrini",
-   "stato": "Rientro alla 20"
-  },
-  {
-   "n": "Rensch",
-   "stato": "Rientro alla 16"
-  }
- ],
- "Monza": [
-  {
-   "n": "Folorunsho",
-   "stato": "Rientro alla 15"
-  },
-  {
-   "n": "Ngonge",
-   "stato": "Rientro alla 15"
-  },
-  {
-   "n": "Maye",
-   "stato": "Da valutare"
-  }
- ],
- "Como": [
-  {
-   "n": "Rodríguez",
-   "stato": "Rientro alla 17"
-  },
-  {
-   "n": "Kean",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Kambwala",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Milla",
-   "stato": "Da valutare"
-  },
-  {
-   "n": "Baturina",
-   "stato": "Da valutare"
-  }
- ],
  "Frosinone": [
   {
    "n": "Bîrligea",
@@ -123,8 +63,12 @@
    "stato": "Da valutare"
   },
   {
-   "n": "Fatah",
-   "stato": "Da valutare"
+   "n": "Gandelman",
+   "stato": ""
+  },
+  {
+   "n": "Tiago Gabriel",
+   "stato": ""
   }
  ],
  "Genoa": [
@@ -147,10 +91,6 @@
  ],
  "Torino": [
   {
-   "n": "Israel",
-   "stato": "Da valutare"
-  },
-  {
    "n": "Ismajli",
    "stato": "Da valutare"
   },
@@ -171,6 +111,10 @@
   {
    "n": "Marusic",
    "stato": "Rientro alla 16"
+  },
+  {
+   "n": "Taylor",
+   "stato": "Da valutare"
   }
  ],
  "Atalanta": [
@@ -205,8 +149,8 @@
    "stato": "Rientro alla 29"
   },
   {
-   "n": "Kelly",
-   "stato": "Da valutare"
+   "n": "Cabal",
+   "stato": "Rientro alla 23"
   }
  ],
  "Udinese": [
@@ -247,6 +191,10 @@
   {
    "n": "Loftus-Cheek",
    "stato": "Rientro alla 15"
+  },
+  {
+   "n": "Gila",
+   "stato": "Da valutare"
   }
  ],
  "Parma": [
